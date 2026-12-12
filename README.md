@@ -62,7 +62,3 @@
   <img src="https://github-readme-stats.vercel.app/api?username=yecairdrop&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="165">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yecairdrop&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165">
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=yecairdrop&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165">
-</p>
